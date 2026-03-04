@@ -55,4 +55,6 @@ buildNumber.properties
 ehthumbs.db
 Thumbs.db
 
+# Private developer notes — not pushed to repo
 DEVELOPMENT.md
+PRO_ROADMAP.md
