@@ -62,3 +62,5 @@ PRO*.md
 GIT*.md
 private.key
 superkey.lic
+*.md
+!README.md
